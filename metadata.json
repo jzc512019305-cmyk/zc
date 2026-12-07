@@ -1,0 +1,6 @@
+{
+  "name": "弹幕突围",
+  "description": "竖屏伪 3D 透视跑酷射击小游戏，离线单文件运行，支持相对位移拖拽、可射击红蓝数值门、武器升级油桶与 Boss 挑战。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

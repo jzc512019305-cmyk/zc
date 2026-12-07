@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">弹幕突围</string>
+    <string name="game_webview_description">弹幕突围游戏画布</string>
+</resources>
